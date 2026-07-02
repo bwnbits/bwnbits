@@ -316,9 +316,16 @@ https://github.com/bwnbits/mac-cleanup
 
 # 🏅 Certifications
 
+- ✅ Google UX Design Professional Certificate — Coursera
+- ✅ Python Programming – A Practical Approach — E & ICT Academy, IIT Kanpur
 - ✅ Cybersecurity Fundamentals — IBM SkillsBuild
-- ✅ Cloud Computing — ICT Academy
-- ✅ Google UX Design — Coursera
+- ✅ Introduction to Data Science — Great Learning Academy
+- ✅ Foundations of User Experience (UX) Design — Google (Coursera)
+- ✅ CloudSEK XVigil Professional Training — CloudSEK
+- ✅ National Intellectual Property Awareness Mission (NIPAM) — Government of India
+- ✅ Online Data Security — IBM SkillsBuild
+- ✅ Cyber Security Training for Beginners — IBM SkillsBuild
+- ✅ Introduction to Cyber Security — Great Learning Academy
 
 ---
 
