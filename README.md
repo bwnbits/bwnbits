@@ -354,7 +354,7 @@ Current Focus:
 
 <p align="center">
 
-<a href="mailto:abhishekruhelaa@gmail.com">
+<a href="mailto:bwnbits@gmail.com">
 <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
