@@ -179,6 +179,25 @@ A lightweight menu bar utility that monitors real-time upload and download speed
 https://github.com/bwnbits/netpulse
 
 ---
+## ⏱️ StudyTimer
+
+**Swift | macOS | Productivity**
+
+A calm, native macOS focus timer designed to turn focused study sessions into visible progress.
+
+### Key Features
+
+- ⏱️ Focus session timer
+- 📚 Study-session tracking
+- 📈 Visible productivity progress
+- 🍎 Native macOS experience
+- ⚡ Lightweight and distraction-free
+- 🧠 Designed around focused study workflows
+
+🔗 **Repository:**  
+https://github.com/bwnbits/StudyTimer
+
+---
 
 ## 🔋 BatteryMenu
 
